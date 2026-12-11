@@ -6,28 +6,6 @@
     "description": "midjourney repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/4326215?u=0c459c6b373cb854c019b64d653c447aaeefb18b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.</div>",
-            "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-            "title": "Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-            "date_modified": "2026-12-10T12:28:59.000Z",
-            "date_published": "2023-05-09T14:12:37.000Z",
-            "author": {
-                "name": "Anil-matcha",
-                "url": "https://github.com/Anil-matcha"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/23468524?u=1f81ff64269b89232e388cd58f3edd7f5b679b19&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>FastMCP server for Midjourney image generation via PiAPI, with daily USD cost cap, per-call audit, and SSRF-safe image URL inputs. 11 tools.</div>",
-            "url": "https://github.com/adelaidasofia/midjourney-mcp",
-            "title": "adelaidasofia/midjourney-mcp: FastMCP server for Midjourney image generation via PiAPI, with daily USD cost cap, per-call audit, and SSRF-safe image URL inputs. 11 tools.",
-            "date_modified": "2026-11-06T12:58:27.000Z",
-            "date_published": "2026-05-26T02:54:17.000Z",
-            "author": {
-                "name": "adelaidasofia",
-                "url": "https://github.com/adelaidasofia"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)</div>",
             "url": "https://github.com/modelpop-ai/benchmarks",
             "title": "modelpop-ai/benchmarks: Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)",
@@ -39,135 +17,47 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/358982354?u=532e9eea4959d403b6bf91f61760727fb1865181&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️</div>",
-            "url": "https://github.com/Gloryclidone/Midjourney-Unlimited-Generator",
-            "title": "Gloryclidone/Midjourney-Unlimited-Generator: ⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️",
-            "date_modified": "2026-12-05T11:45:40.000Z",
-            "date_published": "2026-12-05T11:44:18.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/13973117?u=d8d69bc9a1c6913a893bce15c3580d11eb570e30&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A curated collection of AI image prompts with visual examples for image generation, photo editing, portraits, illustrations, posters, product photography, and creative design.</div>",
+            "url": "https://github.com/CoderLim/awesome-ai-image-prompts",
+            "title": "CoderLim/awesome-ai-image-prompts: A curated collection of AI image prompts with visual examples for image generation, photo editing, portraits, illustrations, posters, product photography, and creative design.",
+            "date_modified": "2026-12-09T02:38:57.000Z",
+            "date_published": "2026-11-25T15:01:16.000Z",
             "author": {
-                "name": "Gloryclidone",
-                "url": "https://github.com/Gloryclidone"
+                "name": "CoderLim",
+                "url": "https://github.com/CoderLim"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208182943?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI Stock Video Generator 2026 🎬 - Free &amp; Open Source</div>",
-            "url": "https://github.com/mounish07-tech/Pixel-Portrait-Studio",
-            "title": "mounish07-tech/Pixel-Portrait-Studio: AI Stock Video Generator 2026 🎬 - Free & Open Source",
-            "date_modified": "2026-11-12T10:07:24.000Z",
-            "date_published": "2026-05-25T09:12:39.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/355464245?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Patched Shadowrocket config (Johnshall lazy_group + ad-block + DNS + Midjourney)</div>",
+            "url": "https://github.com/saiyanmuse996/shadowrocket-config",
+            "title": "saiyanmuse996/shadowrocket-config: Patched Shadowrocket config (Johnshall lazy_group + ad-block + DNS + Midjourney)",
+            "date_modified": "2026-11-28T14:28:36.000Z",
+            "date_published": "2026-11-27T15:12:33.000Z",
             "author": {
-                "name": "mounish07-tech",
-                "url": "https://github.com/mounish07-tech"
+                "name": "saiyanmuse996",
+                "url": "https://github.com/saiyanmuse996"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/297071095?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>VerdantFlare Midjourney personal-account channel app (ehmo/mj + KasmVNC multi-slot)</div>",
-            "url": "https://github.com/verdantflarehub/verdantflare-app-midjourney",
-            "title": "verdantflarehub/verdantflare-app-midjourney: VerdantFlare Midjourney personal-account channel app (ehmo/mj + KasmVNC multi-slot)",
-            "date_modified": "2026-12-07T18:11:09.000Z",
-            "date_published": "2026-12-07T18:07:56.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/63357341?u=621e2f430d9fe2be80fb9d24314756829eef35dd&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Curated awesome list of AI Image prompts from across the web covering models like Midjourney V8.2, GPT Image 2.6, FLUX 3, Grok Imagine Image 2.0, Qwen Image 3.0 Pro, Seedream 5.0 Pro, Nano Banana 2.1, etc. with their sources</div>",
+            "url": "https://github.com/tejasashinde/awesome-image-prompts",
+            "title": "tejasashinde/awesome-image-prompts: Curated awesome list of AI Image prompts from across the web covering models like Midjourney V8.2, GPT Image 2.6, FLUX 3, Grok Imagine Image 2.0, Qwen Image 3.0 Pro, Seedream 5.0 Pro, Nano Banana 2.1, etc. with their sources",
+            "date_modified": "2026-12-02T11:22:10.000Z",
+            "date_published": "2026-04-25T15:22:04.000Z",
             "author": {
-                "name": "verdantflarehub",
-                "url": "https://github.com/verdantflarehub"
+                "name": "tejasashinde",
+                "url": "https://github.com/tejasashinde"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official ModelPop AI MCP Server — call Midjourney V8.2/V7 (no Discord), GPT Image 2.6, NanoBanana Pro, Seedance 2.5, Wan 3.0 &amp; Grok Video from Claude Code, Cursor &amp; Claude Desktop.</div>",
-            "url": "https://github.com/modelpop-ai/modelpop-mcp-server",
-            "title": "modelpop-ai/modelpop-mcp-server: Official ModelPop AI MCP Server — call Midjourney V8.2/V7 (no Discord), GPT Image 2.6, NanoBanana Pro, Seedance 2.5, Wan 3.0 & Grok Video from Claude Code, Cursor & Claude Desktop.",
-            "date_modified": "2026-12-10T00:53:49.000Z",
-            "date_published": "2026-12-07T01:11:09.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/354274665?u=1eebf31a2fedb5828713ceba03f1a0ef7d17383c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney Ai Art Generator 2026 Version Repack Lifetime Instant &amp; Install For Windows Mac High Res Ultra Vivid 3d Neural Render Ai Picture Bot Discord Based Ai Img Model Access Complete Bundle No Sub Com License Perpetual Use</div>",
+            "url": "https://github.com/CoveRookTrip/Midjourney-Desktop-2026",
+            "title": "CoveRookTrip/Midjourney-Desktop-2026: Midjourney Ai Art Generator 2026 Version Repack Lifetime Instant & Install For Windows Mac High Res Ultra Vivid 3d Neural Render Ai Picture Bot Discord Based Ai Img Model Access Complete Bundle No Sub Com License Perpetual Use",
+            "date_modified": "2026-11-17T15:06:29.000Z",
+            "date_published": "2026-11-17T15:06:00.000Z",
             "author": {
-                "name": "modelpop-ai",
-                "url": "https://github.com/modelpop-ai"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/8538032?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>精选 Gemini、ChatGPT、Midjourney、Stable Diffusion 等高质量提示词</div>",
-            "url": "https://github.com/102896351/prompt-gallery",
-            "title": "102896351/prompt-gallery: 精选 Gemini、ChatGPT、Midjourney、Stable Diffusion 等高质量提示词",
-            "date_modified": "2026-11-05T01:39:12.000Z",
-            "date_published": "2026-08-02T12:56:33.000Z",
-            "author": {
-                "name": "102896351",
-                "url": "https://github.com/102896351"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/320371942?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>End-to-end AI filmmaking &amp; video production pipeline for Claude Code, Antigravity &amp; Cursor — from 1-line idea to Hollywood screenplay, 8-sheet storyboard, character cards, Blender previs &amp; raw video prompts (EN/中文)</div>",
-            "url": "https://github.com/Zq1641/ai-cinema-pipeline",
-            "title": "Zq1641/ai-cinema-pipeline: End-to-end AI filmmaking & video production pipeline for Claude Code, Antigravity & Cursor — from 1-line idea to Hollywood screenplay, 8-sheet storyboard, character cards, Blender previs & raw video prompts (EN/中文)",
-            "date_modified": "2026-12-10T07:47:51.000Z",
-            "date_published": "2026-09-16T04:47:31.000Z",
-            "author": {
-                "name": "Zq1641",
-                "url": "https://github.com/Zq1641"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/249645679?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Claude skill that turns rough ideas into Master Prompts tailored to the target AI tool (Claude, GPT, Gemini, Midjourney, Cursor and more)</div>",
-            "url": "https://github.com/SIEM-06/prompt-engineer-skill",
-            "title": "SIEM-06/prompt-engineer-skill: Claude skill that turns rough ideas into Master Prompts tailored to the target AI tool (Claude, GPT, Gemini, Midjourney, Cursor and more)",
-            "date_modified": "2026-12-10T08:24:14.000Z",
-            "date_published": "2026-12-10T08:02:08.000Z",
-            "author": {
-                "name": "SIEM-06",
-                "url": "https://github.com/SIEM-06"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/297071095?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>VerdantFlare APIMart Midjourney v8.2 / Niji 8 Channel App</div>",
-            "url": "https://github.com/verdantflarehub/verdantflare-app-apimart",
-            "title": "verdantflarehub/verdantflare-app-apimart: VerdantFlare APIMart Midjourney v8.2 / Niji 8 Channel App",
-            "date_modified": "2026-12-02T08:06:37.000Z",
-            "date_published": "2026-12-02T08:06:23.000Z",
-            "author": {
-                "name": "verdantflarehub",
-                "url": "https://github.com/verdantflarehub"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/187858969?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Generative AI Art &amp; Midjourney Hub - Curated &amp; Verified Public Community Directory [GitHub Pages]</div>",
-            "url": "https://github.com/jibranpcccc/generative-ai-art-midjourney-hub",
-            "title": "jibranpcccc/generative-ai-art-midjourney-hub: Generative AI Art & Midjourney Hub - Curated & Verified Public Community Directory [GitHub Pages]",
-            "date_modified": "2026-11-11T07:04:48.000Z",
-            "date_published": "2026-09-12T10:30:02.000Z",
-            "author": {
-                "name": "jibranpcccc",
-                "url": "https://github.com/jibranpcccc"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/351326814?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official prompting guides for mainstream image/video models (GPT Image, Nano Banana, Midjourney, Seedream, Veo, Runway, Kling, Luma, Seedance), distilled into an agent skill — official sources only.</div>",
-            "url": "https://github.com/FarAwayAI-lab/media-prompt-craft",
-            "title": "FarAwayAI-lab/media-prompt-craft: Official prompting guides for mainstream image/video models (GPT Image, Nano Banana, Midjourney, Seedream, Veo, Runway, Kling, Luma, Seedance), distilled into an agent skill — official sources only.",
-            "date_modified": "2026-12-10T06:42:16.000Z",
-            "date_published": "2026-12-10T06:42:14.000Z",
-            "author": {
-                "name": "FarAwayAI-lab",
-                "url": "https://github.com/FarAwayAI-lab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/69070521?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney Web Open-Source Toolkit: Unified Liquid-Glass Island, Offline Chinese UI &amp; Custom Dict, Interactive Style Picker, Prompt Lookup, Native Right-Click Menu &amp; Auto Backup</div>",
-            "url": "https://github.com/abosstt/midjourney-toolkit",
-            "title": "abosstt/midjourney-toolkit: Midjourney Web Open-Source Toolkit: Unified Liquid-Glass Island, Offline Chinese UI & Custom Dict, Interactive Style Picker, Prompt Lookup, Native Right-Click Menu & Auto Backup",
-            "date_modified": "2026-12-09T12:47:48.000Z",
-            "date_published": "2026-12-09T12:47:05.000Z",
-            "author": {
-                "name": "abosstt",
-                "url": "https://github.com/abosstt"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367259737?u=c8d8ddd1681df04c8e126b5f5ad399be0013b421&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Free copy-paste AI prompts for ChatGPT, Gemini, Midjourney, Claude, Sora and Veo</div>",
-            "url": "https://github.com/proaiprompts-official/free-ai-prompts",
-            "title": "proaiprompts-official/free-ai-prompts: Free copy-paste AI prompts for ChatGPT, Gemini, Midjourney, Claude, Sora and Veo",
-            "date_modified": "2026-12-10T06:05:51.000Z",
-            "date_published": "2026-12-10T06:04:06.000Z",
-            "author": {
-                "name": "proaiprompts-official",
-                "url": "https://github.com/proaiprompts-official"
+                "name": "CoveRookTrip",
+                "url": "https://github.com/CoveRookTrip"
             }
         },
         {
@@ -182,14 +72,146 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/119287898?u=1c28184fc715f0e54c26276ca953137a5a0e0de4&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>水仙的AI提示词｜5,000+ 中文 AI 绘画提示词库：检索 / 分类 / 一键复制。提示词覆盖 ChatGPT、Grok、Gemini、Midjourney、Stable Diffusion、Flux、即梦、可灵、豆包、海螺、文心一格等主流生图模型。源码 + 数据集全部开源。</div>",
-            "url": "https://github.com/BaYue-SYJ/shuixian-prompts",
-            "title": "BaYue-SYJ/shuixian-prompts: 水仙的AI提示词｜5,000+ 中文 AI 绘画提示词库：检索 / 分类 / 一键复制。提示词覆盖 ChatGPT、Grok、Gemini、Midjourney、Stable Diffusion、Flux、即梦、可灵、豆包、海螺、文心一格等主流生图模型。源码 + 数据集全部开源。",
-            "date_modified": "2026-12-10T10:50:30.000Z",
-            "date_published": "2026-08-01T02:27:19.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/237574830?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official Apergrex / FrankLab community node for n8n — 30 AI media, Midjourney 16-action, FFmpeg montage, voice/dubbing &amp; 14-network social modules in 1 zero-dependency node.</div>",
+            "url": "https://github.com/d906090-rgb/n8n-nodes-franklab",
+            "title": "d906090-rgb/n8n-nodes-franklab: Official Apergrex / FrankLab community node for n8n — 30 AI media, Midjourney 16-action, FFmpeg montage, voice/dubbing & 14-network social modules in 1 zero-dependency node.",
+            "date_modified": "2026-11-27T06:42:02.000Z",
+            "date_published": "2026-06-04T13:03:50.000Z",
             "author": {
-                "name": "BaYue-SYJ",
-                "url": "https://github.com/BaYue-SYJ"
+                "name": "d906090-rgb",
+                "url": "https://github.com/d906090-rgb"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/358982354?u=532e9eea4959d403b6bf91f61760727fb1865181&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️</div>",
+            "url": "https://github.com/Gloryclidone/Midjourney-Unlimited-Generator",
+            "title": "Gloryclidone/Midjourney-Unlimited-Generator: ⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️",
+            "date_modified": "2026-12-05T11:45:40.000Z",
+            "date_published": "2026-12-05T11:44:18.000Z",
+            "author": {
+                "name": "Gloryclidone",
+                "url": "https://github.com/Gloryclidone"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/315078745?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney – A desktop tool to enhance your Midjourney experience with advanced prompts and unlimited generations on Windows.</div>",
+            "url": "https://github.com/beta-dream-24495/Midjourney-Advanced-Prompt-Helper",
+            "title": "beta-dream-24495/Midjourney-Advanced-Prompt-Helper: Midjourney – A desktop tool to enhance your Midjourney experience with advanced prompts and unlimited generations on Windows.",
+            "date_modified": "2026-11-12T11:54:35.000Z",
+            "date_published": "2026-08-10T06:21:00.000Z",
+            "author": {
+                "name": "beta-dream-24495",
+                "url": "https://github.com/beta-dream-24495"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/128661736?u=13f3af47d403aeee192c793ff9bc23446f637ead&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI 디자인에 부족한 균형과 센스를 보강하는 Claude 스킬 — 한글 폰트 · 스타일 그리드 · 균형 점검 | A Claude skill that adds balance and design sense to AI-made designs</div>",
+            "url": "https://github.com/nk-mjk/design-sense",
+            "title": "nk-mjk/design-sense: AI 디자인에 부족한 균형과 센스를 보강하는 Claude 스킬 — 한글 폰트 · 스타일 그리드 · 균형 점검 | A Claude skill that adds balance and design sense to AI-made designs",
+            "date_modified": "2026-12-04T12:36:19.000Z",
+            "date_published": "2026-12-01T14:02:59.000Z",
+            "author": {
+                "name": "nk-mjk",
+                "url": "https://github.com/nk-mjk"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367545425?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Zero-dependency Virtual Card &amp; AI Subscription Top-Up MCP Server + Agent Skill (Claude Code, Cursor, Codex, Windsurf) with spend guardrails &amp; key-free dry run | AI 虚拟卡开卡 · USDT 虚拟卡 · ChatGPT Plus / Claude Pro / Gemini / SuperGrok AI 代充自动充值 MCP 服务</div>",
+            "url": "https://github.com/subrail-ai/mcp-virtual-card-ai-topup",
+            "title": "subrail-ai/mcp-virtual-card-ai-topup: Zero-dependency Virtual Card & AI Subscription Top-Up MCP Server + Agent Skill (Claude Code, Cursor, Codex, Windsurf) with spend guardrails & key-free dry run | AI 虚拟卡开卡 · USDT 虚拟卡 · ChatGPT Plus / Claude Pro / Gemini / SuperGrok AI 代充自动充值 MCP 服务",
+            "date_modified": "2026-12-11T03:54:00.000Z",
+            "date_published": "2026-12-10T19:59:27.000Z",
+            "author": {
+                "name": "subrail-ai",
+                "url": "https://github.com/subrail-ai"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367545425?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>2026 AI Subscription Virtual Card Billing Compatibility Matrix (JSON/CSV/llms.txt) + Stripe decline_code diagnostic CLI &amp; US tax-free billing calculator across 16 AI tools (ChatGPT, Claude, Cursor, Midjourney, Gemini, Grok) | AI 虚拟卡代充 · USDT 虚拟卡防拒付矩阵与免税账单指南</div>",
+            "url": "https://github.com/subrail-ai/ai-subscription-card-matrix",
+            "title": "subrail-ai/ai-subscription-card-matrix: 2026 AI Subscription Virtual Card Billing Compatibility Matrix (JSON/CSV/llms.txt) + Stripe decline_code diagnostic CLI & US tax-free billing calculator across 16 AI tools (ChatGPT, Claude, Cursor, Midjourney, Gemini, Grok) | AI 虚拟卡代充 · USDT 虚拟卡防拒付矩阵与免税账单指南",
+            "date_modified": "2026-12-11T03:54:07.000Z",
+            "date_published": "2026-12-10T19:59:55.000Z",
+            "author": {
+                "name": "subrail-ai",
+                "url": "https://github.com/subrail-ai"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/8538032?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>精选 Gemini、ChatGPT、Midjourney、Stable Diffusion 等高质量提示词</div>",
+            "url": "https://github.com/102896351/prompt-gallery",
+            "title": "102896351/prompt-gallery: 精选 Gemini、ChatGPT、Midjourney、Stable Diffusion 等高质量提示词",
+            "date_modified": "2026-11-05T01:39:12.000Z",
+            "date_published": "2026-08-02T12:56:33.000Z",
+            "author": {
+                "name": "102896351",
+                "url": "https://github.com/102896351"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/61675316?u=2f64ba1094392fa610c59c5e574d2903fedb6976&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>100+ AI tools &amp; open-source pipelines for faceless YouTube, Shorts &amp; TikTok (EN/中文/ES/JA/KO): TTS &amp; local voices (ElevenLabs/Kokoro/Qwen3), video (Kling/Seedance/Veo/Wan/Runway), editing, automation &amp; 2026-2027 YPP rules.</div>",
+            "url": "https://github.com/sasharun/awesome-faceless",
+            "title": "sasharun/awesome-faceless: 100+ AI tools & open-source pipelines for faceless YouTube, Shorts & TikTok (EN/中文/ES/JA/KO): TTS & local voices (ElevenLabs/Kokoro/Qwen3), video (Kling/Seedance/Veo/Wan/Runway), editing, automation & 2026-2027 YPP rules.",
+            "date_modified": "2026-12-07T11:33:46.000Z",
+            "date_published": "2025-12-12T18:40:34.000Z",
+            "author": {
+                "name": "sasharun",
+                "url": "https://github.com/sasharun"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/200376165?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Extensible local-first framework for indexing, generating and orchestrating AI image assets</div>",
+            "url": "https://github.com/picteus/picteus",
+            "title": "picteus/picteus: Extensible local-first framework for indexing, generating and orchestrating AI image assets",
+            "date_modified": "2026-12-11T07:01:05.000Z",
+            "date_published": "2026-01-18T18:35:59.000Z",
+            "author": {
+                "name": "picteus",
+                "url": "https://github.com/picteus"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/178056107?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>日式暗黑悬疑电影风 AI 绘图提示词 Agent Skill（中英文双语，适配 Midjourney V9 / Seedream 5.5）</div>",
+            "url": "https://github.com/huihuihui-wq/rainy-night-image-prompts",
+            "title": "huihuihui-wq/rainy-night-image-prompts: 日式暗黑悬疑电影风 AI 绘图提示词 Agent Skill（中英文双语，适配 Midjourney V9 / Seedream 5.5）",
+            "date_modified": "2026-12-11T06:42:06.000Z",
+            "date_published": "2026-12-11T06:42:04.000Z",
+            "author": {
+                "name": "huihuihui-wq",
+                "url": "https://github.com/huihuihui-wq"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367476560?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>基于 Google Antigravity（反重力）的 Midjourney 全功能伴侣插件：网页端 Explore 实时流、V9/V8.2/V8.1/V8/Niji 7/Video 生图（含 Thinking 与 4K 放大）、Moodboards 情绪板同步与视觉色卡工作台</div>",
+            "url": "https://github.com/AresJimmy25/agy-midjourney-explore",
+            "title": "AresJimmy25/agy-midjourney-explore: 基于 Google Antigravity（反重力）的 Midjourney 全功能伴侣插件：网页端 Explore 实时流、V9/V8.2/V8.1/V8/Niji 7/Video 生图（含 Thinking 与 4K 放大）、Moodboards 情绪板同步与视觉色卡工作台",
+            "date_modified": "2026-12-11T06:22:10.000Z",
+            "date_published": "2026-12-11T06:04:59.000Z",
+            "author": {
+                "name": "AresJimmy25",
+                "url": "https://github.com/AresJimmy25"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/351881908?u=d923d0ccfe7b3c70b4bf00ace67e2481abd43859&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>midjourney pro setup — midjourney pro setup — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.</div>",
+            "url": "https://github.com/Cyclonebatmagnify/Midjourney-Pro-Setup-Full-Version-Install-Notes",
+            "title": "Cyclonebatmagnify/Midjourney-Pro-Setup-Full-Version-Install-Notes: midjourney pro setup — midjourney pro setup — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
+            "date_modified": "2026-11-27T16:52:39.000Z",
+            "date_published": "2026-11-23T21:57:32.000Z",
+            "author": {
+                "name": "Cyclonebatmagnify",
+                "url": "https://github.com/Cyclonebatmagnify"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/43433746?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI tool tutorials, honest comparisons, and beginner-friendly guides. Helping you find and master the best AI tools — ChatGPT, Midjourney, Claude, and more.</div>",
+            "url": "https://github.com/zhoupeng20188/ai-kit-guides",
+            "title": "zhoupeng20188/ai-kit-guides: AI tool tutorials, honest comparisons, and beginner-friendly guides. Helping you find and master the best AI tools — ChatGPT, Midjourney, Claude, and more.",
+            "date_modified": "2026-11-11T11:31:39.000Z",
+            "date_published": "2026-06-27T11:04:16.000Z",
+            "author": {
+                "name": "zhoupeng20188",
+                "url": "https://github.com/zhoupeng20188"
             }
         },
         {
@@ -201,28 +223,6 @@
             "author": {
                 "name": "Armorys",
                 "url": "https://github.com/Armorys"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/237325697?u=c361832dff06ef36c2784c00bbddaf599d1d30a5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney prompts for stock photos: 24 Midjourney V8.2 templates that pass Adobe Stock review (2027), prompt formula and AI rules. By CyberStock <a href=\"https://cyberstock.lol\" class=\"Link--inTextBlock\" rel=\"nofollow\">https://cyberstock.lol</a></div>",
-            "url": "https://github.com/bnprt-lab/midjourney-prompts-for-stock-photos",
-            "title": "bnprt-lab/midjourney-prompts-for-stock-photos: Midjourney prompts for stock photos: 24 Midjourney V8.2 templates that pass Adobe Stock review (2027), prompt formula and AI rules. By CyberStock https://cyberstock.lol",
-            "date_modified": "2026-12-10T03:19:26.000Z",
-            "date_published": "2026-12-09T09:55:15.000Z",
-            "author": {
-                "name": "bnprt-lab",
-                "url": "https://github.com/bnprt-lab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Unified pay-as-you-go AI API gateway examples (OpenAI-compatible /v1) for Claude, GPT, Gemini, Midjourney (no Discord), Seedance 2.5, Wan 3.0 &amp; GPT Image 2.6.</div>",
-            "url": "https://github.com/modelpop-ai/modelpop-examples",
-            "title": "modelpop-ai/modelpop-examples: Unified pay-as-you-go AI API gateway examples (OpenAI-compatible /v1) for Claude, GPT, Gemini, Midjourney (no Discord), Seedance 2.5, Wan 3.0 & GPT Image 2.6.",
-            "date_modified": "2026-12-10T00:52:13.000Z",
-            "date_published": "2026-11-30T03:27:49.000Z",
-            "author": {
-                "name": "modelpop-ai",
-                "url": "https://github.com/modelpop-ai"
             }
         }
     ]
