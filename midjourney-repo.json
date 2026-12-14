@@ -6,14 +6,14 @@
     "description": "midjourney repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/187564634?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A searchable archive of 19,244 AI image prompts, each with the picture it made.</div>",
-            "url": "https://github.com/Bilal140202/ansaribilal-gallery",
-            "title": "Bilal140202/ansaribilal-gallery: A searchable archive of 19,244 AI image prompts, each with the picture it made.",
-            "date_modified": "2026-12-12T03:09:49.000Z",
-            "date_published": "2026-12-11T22:20:03.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/366325984?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney V9 examples &amp; prompts: the best real-world cases (23), picked by EvalCases — with context and links to watch or run each one</div>",
+            "url": "https://github.com/evalcases/awesome-midjourney-v9-cases",
+            "title": "evalcases/awesome-midjourney-v9-cases: Midjourney V9 examples & prompts: the best real-world cases (23), picked by EvalCases — with context and links to watch or run each one",
+            "date_modified": "2026-12-14T11:01:55.000Z",
+            "date_published": "2026-12-13T17:01:36.000Z",
             "author": {
-                "name": "Bilal140202",
-                "url": "https://github.com/Bilal140202"
+                "name": "evalcases",
+                "url": "https://github.com/evalcases"
             }
         },
         {
@@ -28,91 +28,102 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264946440?u=c272e9c991240327cdbde08236d2d4b876ec6e85&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Portfolio, outils IA et fiches Midjourney ICHKA Studio</div>",
-            "url": "https://github.com/ichka-studio/ichka-studio",
-            "title": "ichka-studio/ichka-studio: Portfolio, outils IA et fiches Midjourney ICHKA Studio",
-            "date_modified": "2026-10-31T15:20:50.000Z",
-            "date_published": "2026-05-11T21:07:57.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official BeatAPI MCP server for Midjourney V9 &amp; V8.2 API: generate, vary, upscale, blend, edit, describe, validate flags &amp; estimate cost.</div>",
+            "url": "https://github.com/BeatAPI/midjourney-mcp",
+            "title": "BeatAPI/midjourney-mcp: Official BeatAPI MCP server for Midjourney V9 & V8.2 API: generate, vary, upscale, blend, edit, describe, validate flags & estimate cost.",
+            "date_modified": "2026-12-14T10:15:45.000Z",
+            "date_published": "2026-12-14T10:15:35.000Z",
             "author": {
-                "name": "ichka-studio",
-                "url": "https://github.com/ichka-studio"
+                "name": "BeatAPI",
+                "url": "https://github.com/BeatAPI"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/4326215?u=0c459c6b373cb854c019b64d653c447aaeefb18b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.</div>",
-            "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-            "title": "Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-            "date_modified": "2026-12-13T11:07:06.000Z",
-            "date_published": "2023-05-09T14:12:37.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/38037301?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>PromptPins (<a href=\"https://promptpins.in/\" class=\"Link--inTextBlock\" rel=\"nofollow\">https://promptpins.in/</a>) is a curated gallery of tested AI photo editing and generation prompts in English and Hindi. Creators can preview results and copy face-preserving prompts in one click for Google Gemini, ChatGPT, and Midjourney—covering Boys, Girls, Couples, Christmas, New Year 2027, Makar Sankranti, and Ayyappa Swamy portraits.</div>",
+            "url": "https://github.com/narahari24/gemini-chatgpt-photo-prompts",
+            "title": "narahari24/gemini-chatgpt-photo-prompts: PromptPins (https://promptpins.in/) is a curated gallery of tested AI photo editing and generation prompts in English and Hindi. Creators can preview results and copy face-preserving prompts in one click for Google Gemini, ChatGPT, and Midjourney—covering Boys, Girls, Couples, Christmas, New Year 2027, Makar Sankranti, and Ayyappa Swamy portraits.",
+            "date_modified": "2026-12-14T10:31:31.000Z",
+            "date_published": "2026-12-14T10:31:28.000Z",
             "author": {
-                "name": "Anil-matcha",
-                "url": "https://github.com/Anil-matcha"
+                "name": "narahari24",
+                "url": "https://github.com/narahari24"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/61745780?u=32333f7f2598ce62b33531206d5b6af8fcc0e216&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Unrestricted Open-source alternative to AI video platforms — Free AI image &amp; video generation studio with 200+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed. (Copy of drahmedaboufoul/Open-Generative-AI)</div>",
-            "url": "https://github.com/TuSava/Open-Generative-AI",
-            "title": "TuSava/Open-Generative-AI: Unrestricted Open-source alternative to AI video platforms — Free AI image & video generation studio with 200+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed. (Copy of drahmedaboufoul/Open-Generative-AI)",
-            "date_modified": "2026-12-13T09:16:22.000Z",
-            "date_published": "2026-12-13T09:15:33.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/287365893?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>要设计本地视频工作台，支持 MiniMax H3、Seedance 和 Midjourney。</div>",
+            "url": "https://github.com/zhangzesen33/YAO-design-studio",
+            "title": "zhangzesen33/YAO-design-studio: 要设计本地视频工作台，支持 MiniMax H3、Seedance 和 Midjourney。",
+            "date_modified": "2026-12-04T03:56:14.000Z",
+            "date_published": "2026-11-20T09:15:17.000Z",
             "author": {
-                "name": "TuSava",
-                "url": "https://github.com/TuSava"
+                "name": "zhangzesen33",
+                "url": "https://github.com/zhangzesen33"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/243161520?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation</div>",
-            "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
-            "title": "SenpaiSpide664/ai-visual-prompt-cookbook: AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
-            "date_modified": "2026-12-10T09:39:04.000Z",
-            "date_published": "2026-11-26T19:49:58.000Z",
-            "author": {
-                "name": "SenpaiSpide664",
-                "url": "https://github.com/SenpaiSpide664"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/4226197?u=1a7278554d7ff74b8a702a0a721edb50fd4fe2e8&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Read the prompt, model and settings that AI tools embed in images and videos (Swift, macOS and iOS): ComfyUI, Automatic1111/Forge, InvokeAI, Fooocus, SwarmUI, Midjourney</div>",
-            "url": "https://github.com/jnersn/swift-ai-generation-metadata",
-            "title": "jnersn/swift-ai-generation-metadata: Read the prompt, model and settings that AI tools embed in images and videos (Swift, macOS and iOS): ComfyUI, Automatic1111/Forge, InvokeAI, Fooocus, SwarmUI, Midjourney",
-            "date_modified": "2026-12-11T15:11:29.000Z",
-            "date_published": "2026-10-29T16:24:14.000Z",
-            "author": {
-                "name": "jnersn",
-                "url": "https://github.com/jnersn"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)</div>",
-            "url": "https://github.com/modelpop-ai/benchmarks",
-            "title": "modelpop-ai/benchmarks: Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)",
-            "date_modified": "2026-12-10T02:53:15.000Z",
-            "date_published": "2026-12-08T05:53:34.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official ComfyUI custom nodes for ModelPop AI: pay-as-you-go Seedance 2.5 (Flash &amp; Native 4K), MiniMax-H3 (9 free ref images), GPT Image 2.6, Nano Banana Pro/2.1, Midjourney V8.2/V7 (no Discord), Wan 3.0, HappyWan &amp; Grok Video 1.5 with no charge for failed generations.</div>",
+            "url": "https://github.com/modelpop-ai/comfyui-modelpop",
+            "title": "modelpop-ai/comfyui-modelpop: Official ComfyUI custom nodes for ModelPop AI: pay-as-you-go Seedance 2.5 (Flash & Native 4K), MiniMax-H3 (9 free ref images), GPT Image 2.6, Nano Banana Pro/2.1, Midjourney V8.2/V7 (no Discord), Wan 3.0, HappyWan & Grok Video 1.5 with no charge for failed generations.",
+            "date_modified": "2026-12-14T10:25:55.000Z",
+            "date_published": "2026-12-14T09:33:57.000Z",
             "author": {
                 "name": "modelpop-ai",
                 "url": "https://github.com/modelpop-ai"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/179914528?u=fc615f6944df5b701709573799c2049e187541fc&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Mega image curation via Discord, Pinterest boards or manual upload, AI variations, auto meta tagging, sref tracking, pitch decks and storyboards in one app.</div>",
-            "url": "https://github.com/gordo-v1su4/pindeck",
-            "title": "gordo-v1su4/pindeck: Mega image curation via Discord, Pinterest boards or manual upload, AI variations, auto meta tagging, sref tracking, pitch decks and storyboards in one app.",
-            "date_modified": "2026-11-12T11:09:31.000Z",
-            "date_published": "2025-09-01T06:04:30.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official ModelPop AI MCP Server — call Midjourney V8.2/V7 (no Discord), GPT Image 2.6, NanoBanana Pro, Seedance 2.5, Wan 3.0 &amp; Grok Video from Claude Code, Cursor &amp; Claude Desktop.</div>",
+            "url": "https://github.com/modelpop-ai/modelpop-mcp-server",
+            "title": "modelpop-ai/modelpop-mcp-server: Official ModelPop AI MCP Server — call Midjourney V8.2/V7 (no Discord), GPT Image 2.6, NanoBanana Pro, Seedance 2.5, Wan 3.0 & Grok Video from Claude Code, Cursor & Claude Desktop.",
+            "date_modified": "2026-12-10T00:53:49.000Z",
+            "date_published": "2026-12-07T01:11:09.000Z",
             "author": {
-                "name": "gordo-v1su4",
-                "url": "https://github.com/gordo-v1su4"
+                "name": "modelpop-ai",
+                "url": "https://github.com/modelpop-ai"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/36070006?u=1c0388c06a0277edd455afc91694985bf7518565&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>prompt-writer-kit is a Markdown agent skill and Node linter that turns rough requests into sharp prompts for AI tools.</div>",
-            "url": "https://github.com/NHTanvir/prompt-writer-kit",
-            "title": "NHTanvir/prompt-writer-kit: prompt-writer-kit is a Markdown agent skill and Node linter that turns rough requests into sharp prompts for AI tools.",
-            "date_modified": "2026-12-13T07:35:40.000Z",
-            "date_published": "2026-12-13T07:34:53.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>ComfyUI custom nodes for Midjourney V9 &amp; V8.2 API via BeatAPI — generate 4-image batches, ~6K 4K renders, variations, upscales &amp; describe.</div>",
+            "url": "https://github.com/BeatAPI/midjourney-comfyui",
+            "title": "BeatAPI/midjourney-comfyui: ComfyUI custom nodes for Midjourney V9 & V8.2 API via BeatAPI — generate 4-image batches, ~6K 4K renders, variations, upscales & describe.",
+            "date_modified": "2026-12-14T10:16:45.000Z",
+            "date_published": "2026-12-14T10:16:07.000Z",
             "author": {
-                "name": "NHTanvir",
-                "url": "https://github.com/NHTanvir"
+                "name": "BeatAPI",
+                "url": "https://github.com/BeatAPI"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>n8n community node and workflows for Midjourney V9 &amp; V8.2 API via BeatAPI — automate generate, variation, upscale, blend, and describe.</div>",
+            "url": "https://github.com/BeatAPI/n8n-nodes-midjourney",
+            "title": "BeatAPI/n8n-nodes-midjourney: n8n community node and workflows for Midjourney V9 & V8.2 API via BeatAPI — automate generate, variation, upscale, blend, and describe.",
+            "date_modified": "2026-12-14T10:16:04.000Z",
+            "date_published": "2026-12-14T10:15:47.000Z",
+            "author": {
+                "name": "BeatAPI",
+                "url": "https://github.com/BeatAPI"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Unified pay-as-you-go AI API gateway examples (OpenAI-compatible /v1) for Claude, GPT, Gemini, Midjourney (no Discord), Seedance 2.5, Wan 3.0 &amp; GPT Image 2.6.</div>",
+            "url": "https://github.com/modelpop-ai/modelpop-examples",
+            "title": "modelpop-ai/modelpop-examples: Unified pay-as-you-go AI API gateway examples (OpenAI-compatible /v1) for Claude, GPT, Gemini, Midjourney (no Discord), Seedance 2.5, Wan 3.0 & GPT Image 2.6.",
+            "date_modified": "2026-12-10T00:52:13.000Z",
+            "date_published": "2026-11-30T03:27:49.000Z",
+            "author": {
+                "name": "modelpop-ai",
+                "url": "https://github.com/modelpop-ai"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney API client (V9 &amp; V8.2) for Node.js, TypeScript, Python &amp; cURL via BeatAPI — no Discord bots or cookies, from $0.02/call.</div>",
+            "url": "https://github.com/BeatAPI/midjourney-api",
+            "title": "BeatAPI/midjourney-api: Midjourney API client (V9 & V8.2) for Node.js, TypeScript, Python & cURL via BeatAPI — no Discord bots or cookies, from $0.02/call.",
+            "date_modified": "2026-12-14T10:15:34.000Z",
+            "date_published": "2026-12-14T10:15:25.000Z",
+            "author": {
+                "name": "BeatAPI",
+                "url": "https://github.com/BeatAPI"
             }
         },
         {
@@ -127,69 +138,14 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/203741583?u=647b646d950fabb46735e382bbee484ed7b75182&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Telegram AI 机器人精选（中文）｜ChatGPT、AI 绘画、翻译、写作与自动化机器人，逐一核验持续更新；105 个机器人总榜见主项目 Awesome Telegram Bots CN | Best AI Telegram bots, verified</div>",
-            "url": "https://github.com/Armorys/awesome-telegram-bots-ai",
-            "title": "Armorys/awesome-telegram-bots-ai: Telegram AI 机器人精选（中文）｜ChatGPT、AI 绘画、翻译、写作与自动化机器人，逐一核验持续更新；105 个机器人总榜见主项目 Awesome Telegram Bots CN | Best AI Telegram bots, verified",
-            "date_modified": "2026-10-31T03:26:57.000Z",
-            "date_published": "2026-01-20T15:28:24.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/66861984?u=dc14364429e1a8b4bddec465acc734c75bdaefea&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Next.js Midjourney bulk image generator — Discord bot prompts, AI prompt enhancement, upscale, and gallery (TypeScript, Tailwind, S3).</div>",
+            "url": "https://github.com/fabwaseem/midjourney-bulk-generator",
+            "title": "fabwaseem/midjourney-bulk-generator: Next.js Midjourney bulk image generator — Discord bot prompts, AI prompt enhancement, upscale, and gallery (TypeScript, Tailwind, S3).",
+            "date_modified": "2026-12-14T09:48:38.000Z",
+            "date_published": "2025-06-22T03:39:23.000Z",
             "author": {
-                "name": "Armorys",
-                "url": "https://github.com/Armorys"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/230754914?u=f8dab271af2bf1e29143a20af0d3612330497c15&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Destroy the plastic \"AI look\". Deterministic optical compiler &amp; biometric anti-drift engine for Flux.1, Imagen 3, Midjourney &amp; SDXL. Simulates 150MP medium-format physics, lens MTF sweet spots, and strobe transport.</div>",
-            "url": "https://github.com/FabioLousJay/optical-camera-compiler",
-            "title": "FabioLousJay/optical-camera-compiler: Destroy the plastic \"AI look\". Deterministic optical compiler & biometric anti-drift engine for Flux.1, Imagen 3, Midjourney & SDXL. Simulates 150MP medium-format physics, lens MTF sweet spots, and strobe transport.",
-            "date_modified": "2026-11-08T20:18:23.000Z",
-            "date_published": "2026-09-08T17:43:34.000Z",
-            "author": {
-                "name": "FabioLousJay",
-                "url": "https://github.com/FabioLousJay"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208182943?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI Stock Video Generator 2026 🎬 - Free &amp; Open Source</div>",
-            "url": "https://github.com/mounish07-tech/Pixel-Portrait-Studio",
-            "title": "mounish07-tech/Pixel-Portrait-Studio: AI Stock Video Generator 2026 🎬 - Free & Open Source",
-            "date_modified": "2026-11-12T10:07:24.000Z",
-            "date_published": "2026-05-25T09:12:39.000Z",
-            "author": {
-                "name": "mounish07-tech",
-                "url": "https://github.com/mounish07-tech"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/242802195?u=a9bb0b447b7ef558647b0c8a501cbb0b7e109c86&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.</div>",
-            "url": "https://github.com/ChrisChen667788/wind-comic",
-            "title": "ChrisChen667788/wind-comic: Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.",
-            "date_modified": "2026-12-13T00:50:51.000Z",
-            "date_published": "2026-04-26T00:20:42.000Z",
-            "author": {
-                "name": "ChrisChen667788",
-                "url": "https://github.com/ChrisChen667788"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/342593732?u=77dcfc18fbcfa916153d989b356fcd1199198cbc&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney Account Tool — Midjourney Account Tool — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.</div>",
-            "url": "https://github.com/GalaxyPupaMarch/Midjourney-Account-Tool-Full-Version-Desktop",
-            "title": "GalaxyPupaMarch/Midjourney-Account-Tool-Full-Version-Desktop: Midjourney Account Tool — Midjourney Account Tool — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
-            "date_modified": "2026-12-07T05:41:29.000Z",
-            "date_published": "2026-11-24T22:58:59.000Z",
-            "author": {
-                "name": "GalaxyPupaMarch",
-                "url": "https://github.com/GalaxyPupaMarch"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/261984677?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>用 Midjourney 素体人偶法做 Cosplay/人像合成后期：提示词骨架、翻车纠错、故事线排布，mjweb API 批量出图与自动擦除人偶</div>",
-            "url": "https://github.com/Syking-of-Sky/mj-mannequin-composite",
-            "title": "Syking-of-Sky/mj-mannequin-composite: 用 Midjourney 素体人偶法做 Cosplay/人像合成后期：提示词骨架、翻车纠错、故事线排布，mjweb API 批量出图与自动擦除人偶",
-            "date_modified": "2026-11-14T13:08:57.000Z",
-            "date_published": "2026-11-14T13:08:18.000Z",
-            "author": {
-                "name": "Syking-of-Sky",
-                "url": "https://github.com/Syking-of-Sky"
+                "name": "fabwaseem",
+                "url": "https://github.com/fabwaseem"
             }
         },
         {
@@ -204,25 +160,69 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/291088043?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>PureAI Studio (pureaistudios.com) — Remove 'Made with AI' C2PA Labels &amp; Humanize ChatGPT Text in 1 Click</div>",
-            "url": "https://github.com/revienta32/finanzasmart-autopilot",
-            "title": "revienta32/finanzasmart-autopilot: PureAI Studio (pureaistudios.com) — Remove 'Made with AI' C2PA Labels & Humanize ChatGPT Text in 1 Click",
-            "date_modified": "2026-11-11T15:23:11.000Z",
-            "date_published": "2026-10-16T15:02:33.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/16407664?u=e2f40862e7fefdfdc97e2f9972906370896573e0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A Midjourney-like image generation experience that runs entirely on your Mac</div>",
+            "url": "https://github.com/exalandru/Quantum-Image-Studio",
+            "title": "exalandru/Quantum-Image-Studio: A Midjourney-like image generation experience that runs entirely on your Mac",
+            "date_modified": "2026-12-02T17:50:32.000Z",
+            "date_published": "2026-07-31T09:01:53.000Z",
             "author": {
-                "name": "revienta32",
-                "url": "https://github.com/revienta32"
+                "name": "exalandru",
+                "url": "https://github.com/exalandru"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/51314472?u=68138cbe291eedad856a50534be2a734aebb1d62&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Free AI image prompts with the images they made — GPT Image, Nano Banana, Seedream, Midjourney. CC0. Updated daily from prompix.ai</div>",
-            "url": "https://github.com/p697/ai-image-prompts",
-            "title": "p697/ai-image-prompts: Free AI image prompts with the images they made — GPT Image, Nano Banana, Seedream, Midjourney. CC0. Updated daily from prompix.ai",
-            "date_modified": "2026-11-17T08:12:57.000Z",
-            "date_published": "2026-11-13T08:50:44.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/116460794?u=dea00335d6d42dfa5dbb82c41344274a650ff9cf&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Retro Futura style system tested across 28 image model sets: 22 variants, Muse, Midjourney v9, and 26 Firefly Boards models. Whitepaper, logs, prompts, labeled contact sheets.</div>",
+            "url": "https://github.com/D-the-Designer/retro-futura-model-test",
+            "title": "D-the-Designer/retro-futura-model-test: Retro Futura style system tested across 28 image model sets: 22 variants, Muse, Midjourney v9, and 26 Firefly Boards models. Whitepaper, logs, prompts, labeled contact sheets.",
+            "date_modified": "2026-12-14T09:00:42.000Z",
+            "date_published": "2026-12-14T09:00:39.000Z",
             "author": {
-                "name": "p697",
-                "url": "https://github.com/p697"
+                "name": "D-the-Designer",
+                "url": "https://github.com/D-the-Designer"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/242802195?u=a9bb0b447b7ef558647b0c8a501cbb0b7e109c86&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.</div>",
+            "url": "https://github.com/ChrisChen667788/wind-comic",
+            "title": "ChrisChen667788/wind-comic: Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.",
+            "date_modified": "2026-12-13T17:28:39.000Z",
+            "date_published": "2026-04-26T00:20:42.000Z",
+            "author": {
+                "name": "ChrisChen667788",
+                "url": "https://github.com/ChrisChen667788"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208182943?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI Stock Video Generator 2026 🎬 - Free &amp; Open Source</div>",
+            "url": "https://github.com/mounish07-tech/Pixel-Portrait-Studio",
+            "title": "mounish07-tech/Pixel-Portrait-Studio: AI Stock Video Generator 2026 🎬 - Free & Open Source",
+            "date_modified": "2026-11-12T10:07:24.000Z",
+            "date_published": "2026-05-25T09:12:39.000Z",
+            "author": {
+                "name": "mounish07-tech",
+                "url": "https://github.com/mounish07-tech"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)</div>",
+            "url": "https://github.com/modelpop-ai/benchmarks",
+            "title": "modelpop-ai/benchmarks: Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)",
+            "date_modified": "2026-12-13T14:29:26.000Z",
+            "date_published": "2026-12-08T05:53:34.000Z",
+            "author": {
+                "name": "modelpop-ai",
+                "url": "https://github.com/modelpop-ai"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/277914440?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>   免费 CC0 人体模型姿势参考库，适用于 AI 图像工具（Nano Banana、ChatGPT、ComfyUI、Midjourney）—— 250+ 个姿势 × 5 个角度，线稿格式，名称包含日语/中文/英语/韩语</div>",
+            "url": "https://github.com/ayongsheng777-rgb/shisei",
+            "title": "ayongsheng777-rgb/shisei:    免费 CC0 人体模型姿势参考库，适用于 AI 图像工具（Nano Banana、ChatGPT、ComfyUI、Midjourney）—— 250+ 个姿势 × 5 个角度，线稿格式，名称包含日语/中文/英语/韩语",
+            "date_modified": "2026-12-14T06:34:08.000Z",
+            "date_published": "2026-12-14T06:30:00.000Z",
+            "author": {
+                "name": "ayongsheng777-rgb",
+                "url": "https://github.com/ayongsheng777-rgb"
             }
         }
     ]
