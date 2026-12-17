@@ -6,120 +6,54 @@
     "description": "midjourney repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/125634281?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>116 Midjourney V9, V8.2 and Niji 8 prompts with previews: paragraph text, 4K upscaler, Thinking mode. One click to try each on Freebeat, no Discord.</div>",
-            "url": "https://github.com/freebeatfit/awesome-midjourney-v9-prompts",
-            "title": "freebeatfit/awesome-midjourney-v9-prompts: 116 Midjourney V9, V8.2 and Niji 8 prompts with previews: paragraph text, 4K upscaler, Thinking mode. One click to try each on Freebeat, no Discord.",
-            "date_modified": "2026-12-16T09:52:29.000Z",
-            "date_published": "2026-12-16T09:51:55.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/49271035?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A collection of AI prompts with automated deployment via GitHub Actions. Features elegant management, multilingual support, and CI/CD pipeline.</div>",
+            "url": "https://github.com/shalom-lab/awesome-prompt",
+            "title": "shalom-lab/awesome-prompt: A collection of AI prompts with automated deployment via GitHub Actions. Features elegant management, multilingual support, and CI/CD pipeline.",
+            "date_modified": "2026-05-24T15:56:42.000Z",
+            "date_published": "2025-03-02T08:14:24.000Z",
             "author": {
-                "name": "freebeatfit",
-                "url": "https://github.com/freebeatfit"
+                "name": "shalom-lab",
+                "url": "https://github.com/shalom-lab"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/291923196?u=3402bb2bbd7c9bec743f0cdab6dd328c10cbd339&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>TikTok automation: turn folders of images into beat-synced slideshow videos and post them on a schedule, automatically. Local dashboard included.</div>",
-            "url": "https://github.com/marcoiscoolasf/tiktok-automation",
-            "title": "marcoiscoolasf/tiktok-automation: TikTok automation: turn folders of images into beat-synced slideshow videos and post them on a schedule, automatically. Local dashboard included.",
-            "date_modified": "2026-12-12T21:21:15.000Z",
-            "date_published": "2026-12-12T11:45:41.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/1827047?u=d4a1865be45b786877c59fd379e35ec2445ca8d0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Terminal-native AIGC toolkit: multi-provider image/video/audio generation, Midjourney, chat, AIGC forensics, knowledge base, MCP Server. 终端原生 AIGC 工具包：多厂商图片/视频/音频生成、Midjourney、AI 对话、AIGC 取证、知识库、MCP 集成。</div>",
+            "url": "https://github.com/martianzhang/aigc-cli",
+            "title": "martianzhang/aigc-cli: Terminal-native AIGC toolkit: multi-provider image/video/audio generation, Midjourney, chat, AIGC forensics, knowledge base, MCP Server. 终端原生 AIGC 工具包：多厂商图片/视频/音频生成、Midjourney、AI 对话、AIGC 取证、知识库、MCP 集成。",
+            "date_modified": "2026-11-12T09:01:22.000Z",
+            "date_published": "2026-06-15T03:28:06.000Z",
             "author": {
-                "name": "marcoiscoolasf",
-                "url": "https://github.com/marcoiscoolasf"
+                "name": "martianzhang",
+                "url": "https://github.com/martianzhang"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/358982354?u=532e9eea4959d403b6bf91f61760727fb1865181&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️</div>",
-            "url": "https://github.com/Gloryclidone/Midjourney-Unlimited-Generator",
-            "title": "Gloryclidone/Midjourney-Unlimited-Generator: ⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️",
-            "date_modified": "2026-12-05T11:45:40.000Z",
-            "date_published": "2026-12-05T11:44:18.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367986?u=50108dbec404baf8ae927c6ae51da74140e6fb71&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Personal-use, simplified Midjourney-style image studio powered by your Codex/ChatGPT subscription (or an OpenAI API key)</div>",
+            "url": "https://github.com/vmyazin/imagine-studio",
+            "title": "vmyazin/imagine-studio: Personal-use, simplified Midjourney-style image studio powered by your Codex/ChatGPT subscription (or an OpenAI API key)",
+            "date_modified": "2026-12-11T22:08:04.000Z",
+            "date_published": "2026-12-11T22:07:52.000Z",
             "author": {
-                "name": "Gloryclidone",
-                "url": "https://github.com/Gloryclidone"
+                "name": "vmyazin",
+                "url": "https://github.com/vmyazin"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/282207953?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Curated Midjourney V9 prompts &amp; real visual examples — commercial photography, posters, product renders, architecture, character design &amp; --thinking recipes.</div>",
-            "url": "https://github.com/nereo-io/awesome-midjourney-v9-prompts",
-            "title": "nereo-io/awesome-midjourney-v9-prompts: Curated Midjourney V9 prompts & real visual examples — commercial photography, posters, product renders, architecture, character design & --thinking recipes.",
-            "date_modified": "2026-12-12T13:55:02.000Z",
-            "date_published": "2026-12-12T13:54:23.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/49271035?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A Chrome extension for saving and reusing AI prompts to boost efficiency with quick insertion.</div>",
+            "url": "https://github.com/shalom-lab/easy-prompt",
+            "title": "shalom-lab/easy-prompt: A Chrome extension for saving and reusing AI prompts to boost efficiency with quick insertion.",
+            "date_modified": "2026-12-17T03:03:54.000Z",
+            "date_published": "2025-02-22T11:25:04.000Z",
             "author": {
-                "name": "nereo-io",
-                "url": "https://github.com/nereo-io"
+                "name": "shalom-lab",
+                "url": "https://github.com/shalom-lab"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367476560?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>基于 Google Antigravity（反重力）的 Midjourney 全功能伴侣插件：网页端 Explore 实时流、V9/V8.2/V8.1/V8/Niji 7/Video 生图（含 Thinking 与 4K 放大）、Moodboards 情绪板同步与视觉色卡工作台</div>",
-            "url": "https://github.com/AresJimmy25/agy-midjourney-explore",
-            "title": "AresJimmy25/agy-midjourney-explore: 基于 Google Antigravity（反重力）的 Midjourney 全功能伴侣插件：网页端 Explore 实时流、V9/V8.2/V8.1/V8/Niji 7/Video 生图（含 Thinking 与 4K 放大）、Moodboards 情绪板同步与视觉色卡工作台",
-            "date_modified": "2026-12-11T06:22:10.000Z",
-            "date_published": "2026-12-11T06:04:59.000Z",
-            "author": {
-                "name": "AresJimmy25",
-                "url": "https://github.com/AresJimmy25"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>n8n community node and workflows for Midjourney V9 &amp; V8.2 API via BeatAPI — automate generate, variation, upscale, blend, and describe.</div>",
-            "url": "https://github.com/BeatAPI/n8n-nodes-midjourney",
-            "title": "BeatAPI/n8n-nodes-midjourney: n8n community node and workflows for Midjourney V9 & V8.2 API via BeatAPI — automate generate, variation, upscale, blend, and describe.",
-            "date_modified": "2026-12-14T10:16:04.000Z",
-            "date_published": "2026-12-14T10:15:47.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>ComfyUI custom nodes for Midjourney V9 &amp; V8.2 API via BeatAPI — generate 4-image batches, ~6K 4K renders, variations, upscales &amp; describe.</div>",
-            "url": "https://github.com/BeatAPI/midjourney-comfyui",
-            "title": "BeatAPI/midjourney-comfyui: ComfyUI custom nodes for Midjourney V9 & V8.2 API via BeatAPI — generate 4-image batches, ~6K 4K renders, variations, upscales & describe.",
-            "date_modified": "2026-12-14T10:16:45.000Z",
-            "date_published": "2026-12-14T10:16:07.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official BeatAPI MCP server for Midjourney V9 &amp; V8.2 API: generate, vary, upscale, blend, edit, describe, validate flags &amp; estimate cost.</div>",
-            "url": "https://github.com/BeatAPI/midjourney-mcp",
-            "title": "BeatAPI/midjourney-mcp: Official BeatAPI MCP server for Midjourney V9 & V8.2 API: generate, vary, upscale, blend, edit, describe, validate flags & estimate cost.",
-            "date_modified": "2026-12-14T10:15:45.000Z",
-            "date_published": "2026-12-14T10:15:35.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney API client (V9 &amp; V8.2) for Node.js, TypeScript, Python &amp; cURL via BeatAPI — no Discord bots or cookies, from $0.02/call.</div>",
-            "url": "https://github.com/BeatAPI/midjourney-api",
-            "title": "BeatAPI/midjourney-api: Midjourney API client (V9 & V8.2) for Node.js, TypeScript, Python & cURL via BeatAPI — no Discord bots or cookies, from $0.02/call.",
-            "date_modified": "2026-12-14T10:15:34.000Z",
-            "date_published": "2026-12-14T10:15:25.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/367476560?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>视频抓取风格化加工 Skill（基于 Google Antigravity）：多平台最高画质智能抓取 → 3×3避黑预览定画风 → scdet混合智能抽帧与无损清洗 → 实测主色盘/拼贴/代表帧AI画风卡 → Midjourney Moodboards 双端归档拿 --p 代码</div>",
-            "url": "https://github.com/AresJimmy25/agy-video-stylized-screenshot",
-            "title": "AresJimmy25/agy-video-stylized-screenshot: 视频抓取风格化加工 Skill（基于 Google Antigravity）：多平台最高画质智能抓取 → 3×3避黑预览定画风 → scdet混合智能抽帧与无损清洗 → 实测主色盘/拼贴/代表帧AI画风卡 → Midjourney Moodboards 双端归档拿 --p 代码",
-            "date_modified": "2026-12-16T08:43:35.000Z",
-            "date_published": "2026-12-16T08:43:19.000Z",
-            "author": {
-                "name": "AresJimmy25",
-                "url": "https://github.com/AresJimmy25"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/366325984?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney V9 examples &amp; prompts: the best real-world cases (36), picked by EvalCases — with context and links to watch or run each one</div>",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/366325984?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney V9 examples &amp; prompts: the best real-world cases (43), picked by EvalCases — with context and links to watch or run each one</div>",
             "url": "https://github.com/evalcases/awesome-midjourney-v9-cases",
-            "title": "evalcases/awesome-midjourney-v9-cases: Midjourney V9 examples & prompts: the best real-world cases (36), picked by EvalCases — with context and links to watch or run each one",
-            "date_modified": "2026-12-16T10:01:30.000Z",
+            "title": "evalcases/awesome-midjourney-v9-cases: Midjourney V9 examples & prompts: the best real-world cases (43), picked by EvalCases — with context and links to watch or run each one",
+            "date_modified": "2026-12-17T04:01:40.000Z",
             "date_published": "2026-12-13T17:01:36.000Z",
             "author": {
                 "name": "evalcases",
@@ -127,14 +61,69 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/255483713?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Art for Scout's D&amp;D adventures (Homebrewery modules): Midjourney scenes, covers, tokens and own character art.</div>",
-            "url": "https://github.com/scoutheid-me/dnd-encounter-art",
-            "title": "scoutheid-me/dnd-encounter-art: Art for Scout's D&D adventures (Homebrewery modules): Midjourney scenes, covers, tokens and own character art.",
-            "date_modified": "2026-12-16T07:36:38.000Z",
-            "date_published": "2026-12-16T07:36:35.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/285926286?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official OAuth 2.1 Canvas MCP server for Nimbus AI Studio — orchestrate 40+ AI video, Midjourney 8.2 &amp; 4K models with pre-spend quoting, $12 pay-as-you-go packs &amp; +15% first-order bonus</div>",
+            "url": "https://github.com/backerjim366-maker/nimbus-canvas-mcp",
+            "title": "backerjim366-maker/nimbus-canvas-mcp: Official OAuth 2.1 Canvas MCP server for Nimbus AI Studio — orchestrate 40+ AI video, Midjourney 8.2 & 4K models with pre-spend quoting, $12 pay-as-you-go packs & +15% first-order bonus",
+            "date_modified": "2026-12-17T03:17:48.000Z",
+            "date_published": "2026-12-08T03:05:09.000Z",
             "author": {
-                "name": "scoutheid-me",
-                "url": "https://github.com/scoutheid-me"
+                "name": "backerjim366-maker",
+                "url": "https://github.com/backerjim366-maker"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/20881642?u=93e4ac082b3a4a524ea9689015e46a920ce852e0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>ChatGPT官方中转api，低价稳定快速，支持官方全模型、Midjourney API代理、Claude代理、Suno代理等优质稳定的API接口服务商｜支持 GPT-6.3 Astra、GPT-6.2 Astra / Sol、GPT-6.1 Sol / Terra、gpt-6-astra</div>",
+            "url": "https://github.com/Token173/gpt-api",
+            "title": "Token173/gpt-api: ChatGPT官方中转api，低价稳定快速，支持官方全模型、Midjourney API代理、Claude代理、Suno代理等优质稳定的API接口服务商｜支持 GPT-6.3 Astra、GPT-6.2 Astra / Sol、GPT-6.1 Sol / Terra、gpt-6-astra",
+            "date_modified": "2026-12-17T03:01:59.000Z",
+            "date_published": "2026-05-30T08:42:54.000Z",
+            "author": {
+                "name": "Token173",
+                "url": "https://github.com/Token173"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/4691137?u=e68af04b3dfc9b46135fc7cdc5b8cb9e77cffef5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A catalogue of Midjourney v6 SREF codes</div>",
+            "url": "https://github.com/alexkorol/seedvault",
+            "title": "alexkorol/seedvault: A catalogue of Midjourney v6 SREF codes",
+            "date_modified": "2026-12-17T02:56:37.000Z",
+            "date_published": "2024-06-28T14:27:35.000Z",
+            "author": {
+                "name": "alexkorol",
+                "url": "https://github.com/alexkorol"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/315078745?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney – A desktop tool to enhance your Midjourney experience with advanced prompts and unlimited generations on Windows.</div>",
+            "url": "https://github.com/beta-dream-24495/Midjourney-Advanced-Prompt-Helper",
+            "title": "beta-dream-24495/Midjourney-Advanced-Prompt-Helper: Midjourney – A desktop tool to enhance your Midjourney experience with advanced prompts and unlimited generations on Windows.",
+            "date_modified": "2026-11-12T11:54:35.000Z",
+            "date_published": "2026-08-10T06:21:00.000Z",
+            "author": {
+                "name": "beta-dream-24495",
+                "url": "https://github.com/beta-dream-24495"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208182943?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI Stock Video Generator 2026 🎬 - Free &amp; Open Source</div>",
+            "url": "https://github.com/mounish07-tech/Pixel-Portrait-Studio",
+            "title": "mounish07-tech/Pixel-Portrait-Studio: AI Stock Video Generator 2026 🎬 - Free & Open Source",
+            "date_modified": "2026-11-12T10:07:24.000Z",
+            "date_published": "2026-05-25T09:12:39.000Z",
+            "author": {
+                "name": "mounish07-tech",
+                "url": "https://github.com/mounish07-tech"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/203741583?u=647b646d950fabb46735e382bbee484ed7b75182&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Telegram AI 机器人精选（中文）｜ChatGPT、AI 绘画、翻译、写作与自动化机器人，逐一核验持续更新；105 个机器人总榜见主项目 Awesome Telegram Bots CN | Best AI Telegram bots, verified</div>",
+            "url": "https://github.com/Armorys/awesome-telegram-bots-ai",
+            "title": "Armorys/awesome-telegram-bots-ai: Telegram AI 机器人精选（中文）｜ChatGPT、AI 绘画、翻译、写作与自动化机器人，逐一核验持续更新；105 个机器人总榜见主项目 Awesome Telegram Bots CN | Best AI Telegram bots, verified",
+            "date_modified": "2026-12-17T02:05:21.000Z",
+            "date_published": "2026-01-20T15:28:24.000Z",
+            "author": {
+                "name": "Armorys",
+                "url": "https://github.com/Armorys"
             }
         },
         {
@@ -149,47 +138,47 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>107 creator-shared Midjourney V9 prompts &amp; self-hosted WebP outputs — typography, --thinking, photography, architecture &amp; --sref recipes by BeatAPI.</div>",
-            "url": "https://github.com/BeatAPI/awesome-midjourney-v9-prompts",
-            "title": "BeatAPI/awesome-midjourney-v9-prompts: 107 creator-shared Midjourney V9 prompts & self-hosted WebP outputs — typography, --thinking, photography, architecture & --sref recipes by BeatAPI.",
-            "date_modified": "2026-12-16T07:05:26.000Z",
-            "date_published": "2026-11-30T04:27:44.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)</div>",
-            "url": "https://github.com/modelpop-ai/benchmarks",
-            "title": "modelpop-ai/benchmarks: Reproducible open-source latency, TTFT, and unit-cost benchmarks for multimodal AI APIs (Seedance 2.5, Wan 3.0, MiniMax H3, Grok Video 1.5, Midjourney V8.2, GPT Image 2.6, NanoBanana Pro)",
-            "date_modified": "2026-12-15T11:53:41.000Z",
-            "date_published": "2026-12-08T05:53:34.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/362905081?u=a2489937c469a03512a77513a4d5e83719dec26b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Unified pay-as-you-go AI API gateway examples (OpenAI-compatible /v1) for Claude, GPT, Gemini, Midjourney (no Discord), Seedance 2.5, Wan 3.0 &amp; GPT Image 2.6.</div>",
+            "url": "https://github.com/modelpop-ai/modelpop-examples",
+            "title": "modelpop-ai/modelpop-examples: Unified pay-as-you-go AI API gateway examples (OpenAI-compatible /v1) for Claude, GPT, Gemini, Midjourney (no Discord), Seedance 2.5, Wan 3.0 & GPT Image 2.6.",
+            "date_modified": "2026-12-10T00:52:13.000Z",
+            "date_published": "2026-11-30T03:27:49.000Z",
             "author": {
                 "name": "modelpop-ai",
                 "url": "https://github.com/modelpop-ai"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/119287898?u=1c28184fc715f0e54c26276ca953137a5a0e0de4&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>水仙的AI提示词｜5,000+ 中文 AI 绘画提示词库：检索 / 分类 / 一键复制。提示词覆盖 ChatGPT、Grok、Gemini、Midjourney、Stable Diffusion、Flux、即梦、可灵、豆包、海螺、文心一格等主流生图模型。源码 + 数据集全部开源。</div>",
-            "url": "https://github.com/BaYue-SYJ/shuixian-prompts",
-            "title": "BaYue-SYJ/shuixian-prompts: 水仙的AI提示词｜5,000+ 中文 AI 绘画提示词库：检索 / 分类 / 一键复制。提示词覆盖 ChatGPT、Grok、Gemini、Midjourney、Stable Diffusion、Flux、即梦、可灵、豆包、海螺、文心一格等主流生图模型。源码 + 数据集全部开源。",
-            "date_modified": "2026-12-16T03:22:11.000Z",
-            "date_published": "2026-08-01T02:27:19.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/282207953?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>60 curated Midjourney V9 prompts, --thinking recipes, motion GIF showcases &amp; 3 one-command Agent Skills (Keyframe-to-Video + 0-credit Canvas via Nereo MCP). 11 languages.</div>",
+            "url": "https://github.com/nereo-io/awesome-midjourney-v9-prompts",
+            "title": "nereo-io/awesome-midjourney-v9-prompts: 60 curated Midjourney V9 prompts, --thinking recipes, motion GIF showcases & 3 one-command Agent Skills (Keyframe-to-Video + 0-credit Canvas via Nereo MCP). 11 languages.",
+            "date_modified": "2026-12-16T11:36:19.000Z",
+            "date_published": "2026-12-12T13:54:23.000Z",
             "author": {
-                "name": "BaYue-SYJ",
-                "url": "https://github.com/BaYue-SYJ"
+                "name": "nereo-io",
+                "url": "https://github.com/nereo-io"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/237574830?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official Apergrex / FrankLab community node for n8n — 30 AI media, Midjourney 16-action, FFmpeg montage, voice/dubbing &amp; 14-network social modules in 1 zero-dependency node.</div>",
-            "url": "https://github.com/d906090-rgb/n8n-nodes-franklab",
-            "title": "d906090-rgb/n8n-nodes-franklab: Official Apergrex / FrankLab community node for n8n — 30 AI media, Midjourney 16-action, FFmpeg montage, voice/dubbing & 14-network social modules in 1 zero-dependency node.",
-            "date_modified": "2026-11-27T06:42:02.000Z",
-            "date_published": "2026-06-04T13:03:50.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/1042943?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A prompter guide for or Streamlit</div>",
+            "url": "https://github.com/lelandg/MidjourneyPrompterStreamlit",
+            "title": "lelandg/MidjourneyPrompterStreamlit: A prompter guide for or Streamlit",
+            "date_modified": "2025-05-03T06:46:33.000Z",
+            "date_published": "2025-05-02T14:17:36.000Z",
             "author": {
-                "name": "d906090-rgb",
-                "url": "https://github.com/d906090-rgb"
+                "name": "lelandg",
+                "url": "https://github.com/lelandg"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/1042943?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney prompt builder Streamlit app</div>",
+            "url": "https://github.com/lelandg/PromptForge",
+            "title": "lelandg/PromptForge: Midjourney prompt builder Streamlit app",
+            "date_modified": "2025-11-30T20:28:12.000Z",
+            "date_published": "2025-05-07T15:11:56.000Z",
+            "author": {
+                "name": "lelandg",
+                "url": "https://github.com/lelandg"
             }
         },
         {
@@ -204,25 +193,36 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/224105848?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Turn any Pinterest board or local moodboard into an Agent-Ready Visual Identity Kit (JSON, AGENTS.md, Cursor rules, W3C Design Tokens, CSS, Generative AI Prompts, and MCP Server)</div>",
-            "url": "https://github.com/jonaduran13-creator/pin2brand",
-            "title": "jonaduran13-creator/pin2brand: Turn any Pinterest board or local moodboard into an Agent-Ready Visual Identity Kit (JSON, AGENTS.md, Cursor rules, W3C Design Tokens, CSS, Generative AI Prompts, and MCP Server)",
-            "date_modified": "2026-11-24T17:25:01.000Z",
-            "date_published": "2026-11-24T16:15:10.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/255483713?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Art for Scout's D&amp;D adventures (Homebrewery modules): Midjourney scenes, covers, tokens and own character art.</div>",
+            "url": "https://github.com/scoutheid-me/dnd-encounter-art",
+            "title": "scoutheid-me/dnd-encounter-art: Art for Scout's D&D adventures (Homebrewery modules): Midjourney scenes, covers, tokens and own character art.",
+            "date_modified": "2026-12-16T07:36:38.000Z",
+            "date_published": "2026-12-16T07:36:35.000Z",
             "author": {
-                "name": "jonaduran13-creator",
-                "url": "https://github.com/jonaduran13-creator"
+                "name": "scoutheid-me",
+                "url": "https://github.com/scoutheid-me"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/8538032?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>精选 Gemini、ChatGPT、Midjourney、Stable Diffusion 等高质量提示词</div>",
-            "url": "https://github.com/102896351/prompt-gallery",
-            "title": "102896351/prompt-gallery: 精选 Gemini、ChatGPT、Midjourney、Stable Diffusion 等高质量提示词",
-            "date_modified": "2026-11-05T01:39:12.000Z",
-            "date_published": "2026-08-02T12:56:33.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/343440925?u=c74bc119161abc0a9114c62ffb5507d7f9388ab0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️</div>",
+            "url": "https://github.com/BreakerBoard/Midjourney-Unlimited-Generator",
+            "title": "BreakerBoard/Midjourney-Unlimited-Generator: ⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️",
+            "date_modified": "2026-12-16T15:22:57.000Z",
+            "date_published": "2026-12-16T12:34:43.000Z",
             "author": {
-                "name": "102896351",
-                "url": "https://github.com/102896351"
+                "name": "BreakerBoard",
+                "url": "https://github.com/BreakerBoard"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/352561040?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Image viewer for AI art that reads embedded generation prompts (A1111, ComfyUI, NovelAI, InvokeAI, Midjourney…) and exports them as JSON, TXT or Markdown. Runs in your browser.</div>",
+            "url": "https://github.com/Guyanonymous-x/guyanonymous_Prompt-Lightbox",
+            "title": "Guyanonymous-x/guyanonymous_Prompt-Lightbox: Image viewer for AI art that reads embedded generation prompts (A1111, ComfyUI, NovelAI, InvokeAI, Midjourney…) and exports them as JSON, TXT or Markdown. Runs in your browser.",
+            "date_modified": "2026-12-02T20:29:57.000Z",
+            "date_published": "2026-11-04T17:32:32.000Z",
+            "author": {
+                "name": "Guyanonymous-x",
+                "url": "https://github.com/Guyanonymous-x"
             }
         }
     ]
