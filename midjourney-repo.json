@@ -6,25 +6,58 @@
     "description": "midjourney repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/38037301?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>PromptPins (<a href=\"https://promptpins.in/\" class=\"Link--inTextBlock\" rel=\"nofollow\">https://promptpins.in/</a>) is a curated gallery of tested AI photo editing and generation prompts in English and Hindi. Creators can preview results and copy face-preserving prompts in one click for Google Gemini, ChatGPT, and Midjourney—covering Boys, Girls, Couples, Christmas, New Year 2027, Makar Sankranti, and Ayyappa Swamy portraits.</div>",
-            "url": "https://github.com/narahari24/gemini-chatgpt-photo-prompts",
-            "title": "narahari24/gemini-chatgpt-photo-prompts: PromptPins (https://promptpins.in/) is a curated gallery of tested AI photo editing and generation prompts in English and Hindi. Creators can preview results and copy face-preserving prompts in one click for Google Gemini, ChatGPT, and Midjourney—covering Boys, Girls, Couples, Christmas, New Year 2027, Makar Sankranti, and Ayyappa Swamy portraits.",
-            "date_modified": "2026-12-21T07:47:26.000Z",
-            "date_published": "2026-12-14T10:31:28.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/257295125?u=effa3574546f789fb5a9513ad6af098b39131f21&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>MJ 原图与提示词采集器 — 在 Midjourney 网页一键/拖拽保存无损 PNG 原图并内嵌完整提示词、--p 与 --sref，支持插件内一键云端同步更新</div>",
+            "url": "https://github.com/nuyoah-ai-works/mj-prompt-clipper",
+            "title": "nuyoah-ai-works/mj-prompt-clipper: MJ 原图与提示词采集器 — 在 Midjourney 网页一键/拖拽保存无损 PNG 原图并内嵌完整提示词、--p 与 --sref，支持插件内一键云端同步更新",
+            "date_modified": "2026-12-25T14:42:53.000Z",
+            "date_published": "2026-12-25T11:35:38.000Z",
             "author": {
-                "name": "narahari24",
-                "url": "https://github.com/narahari24"
+                "name": "nuyoah-ai-works",
+                "url": "https://github.com/nuyoah-ai-works"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/253625779?u=3170536956dc97bed99d573b98eb5c2233608610&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A Chrome extension that helps you save Midjourney images and prompts to a Notion database.</div>",
-            "url": "https://github.com/noiz77/mj-to-notion-saver",
-            "title": "noiz77/mj-to-notion-saver: A Chrome extension that helps you save Midjourney images and prompts to a Notion database.",
-            "date_modified": "2026-11-09T08:46:52.000Z",
-            "date_published": "2026-01-08T11:19:02.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/366325984?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney V9 examples &amp; prompts: the best real-world cases (47), picked by EvalCases — with context and links to watch or run each one</div>",
+            "url": "https://github.com/evalcases/awesome-midjourney-v9-cases",
+            "title": "evalcases/awesome-midjourney-v9-cases: Midjourney V9 examples & prompts: the best real-world cases (47), picked by EvalCases — with context and links to watch or run each one",
+            "date_modified": "2026-12-26T04:02:31.000Z",
+            "date_published": "2026-12-13T17:01:36.000Z",
             "author": {
-                "name": "noiz77",
-                "url": "https://github.com/noiz77"
+                "name": "evalcases",
+                "url": "https://github.com/evalcases"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/201197786?u=7069afd5d12fb4acf21908937391fbc2afe63e88&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Safe macOS Accessibility MCP server for a single private Midjourney folder in Chromium browsers</div>",
+            "url": "https://github.com/huangserva/mj-serva-mcp",
+            "title": "huangserva/mj-serva-mcp: Safe macOS Accessibility MCP server for a single private Midjourney folder in Chromium browsers",
+            "date_modified": "2026-12-24T13:05:49.000Z",
+            "date_published": "2026-12-16T12:34:58.000Z",
+            "author": {
+                "name": "huangserva",
+                "url": "https://github.com/huangserva"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208629863?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/r0ze998/midjourney-clone",
+            "title": "r0ze998/midjourney-clone",
+            "date_modified": "2026-11-10T14:08:37.000Z",
+            "date_published": "2025-04-27T11:37:27.000Z",
+            "author": {
+                "name": "r0ze998",
+                "url": "https://github.com/r0ze998"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/242802195?u=a9bb0b447b7ef558647b0c8a501cbb0b7e109c86&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.</div>",
+            "url": "https://github.com/ChrisChen667788/wind-comic",
+            "title": "ChrisChen667788/wind-comic: Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.",
+            "date_modified": "2026-12-25T13:42:32.000Z",
+            "date_published": "2026-04-26T00:20:42.000Z",
+            "author": {
+                "name": "ChrisChen667788",
+                "url": "https://github.com/ChrisChen667788"
             }
         },
         {
@@ -36,72 +69,6 @@
             "author": {
                 "name": "Chuzoly",
                 "url": "https://github.com/Chuzoly"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>n8n community node and workflows for Midjourney V9 &amp; V8.2 API via BeatAPI — automate generate, variation, upscale, blend, and describe.</div>",
-            "url": "https://github.com/BeatAPI/n8n-nodes-midjourney",
-            "title": "BeatAPI/n8n-nodes-midjourney: n8n community node and workflows for Midjourney V9 & V8.2 API via BeatAPI — automate generate, variation, upscale, blend, and describe.",
-            "date_modified": "2026-12-14T10:16:04.000Z",
-            "date_published": "2026-12-14T10:15:47.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official BeatAPI MCP server for Midjourney V9 &amp; V8.2 API: generate, vary, upscale, blend, edit, describe, validate flags &amp; estimate cost.</div>",
-            "url": "https://github.com/BeatAPI/midjourney-mcp",
-            "title": "BeatAPI/midjourney-mcp: Official BeatAPI MCP server for Midjourney V9 & V8.2 API: generate, vary, upscale, blend, edit, describe, validate flags & estimate cost.",
-            "date_modified": "2026-12-14T10:15:45.000Z",
-            "date_published": "2026-12-14T10:15:35.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney API client (V9 &amp; V8.2) for Node.js, TypeScript, Python &amp; cURL via BeatAPI — no Discord bots or cookies, from $0.02/call.</div>",
-            "url": "https://github.com/BeatAPI/midjourney-api",
-            "title": "BeatAPI/midjourney-api: Midjourney API client (V9 & V8.2) for Node.js, TypeScript, Python & cURL via BeatAPI — no Discord bots or cookies, from $0.02/call.",
-            "date_modified": "2026-12-20T07:47:06.000Z",
-            "date_published": "2026-12-14T10:15:25.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>ComfyUI custom nodes for Midjourney V9 &amp; V8.2 API via BeatAPI — generate 4-image batches, ~6K 4K renders, variations, upscales &amp; describe.</div>",
-            "url": "https://github.com/BeatAPI/midjourney-comfyui",
-            "title": "BeatAPI/midjourney-comfyui: ComfyUI custom nodes for Midjourney V9 & V8.2 API via BeatAPI — generate 4-image batches, ~6K 4K renders, variations, upscales & describe.",
-            "date_modified": "2026-12-14T10:16:45.000Z",
-            "date_published": "2026-12-14T10:16:07.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/305982459?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney V9 gallery by BeatAPI · 200 projects by 110 creators on X, including 81 complete prompts and 15 creator templates.</div>",
-            "url": "https://github.com/BeatAPI/awesome-midjourney-v9-prompts",
-            "title": "BeatAPI/awesome-midjourney-v9-prompts: Midjourney V9 gallery by BeatAPI · 200 projects by 110 creators on X, including 81 complete prompts and 15 creator templates.",
-            "date_modified": "2026-12-23T11:58:26.000Z",
-            "date_published": "2026-11-30T04:27:44.000Z",
-            "author": {
-                "name": "BeatAPI",
-                "url": "https://github.com/BeatAPI"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/203741583?u=647b646d950fabb46735e382bbee484ed7b75182&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Telegram AI 机器人精选（中文）｜ChatGPT、AI 绘画、翻译、写作与自动化机器人，逐一核验持续更新；111 个机器人总榜见主项目 Awesome Telegram Bots CN | Best AI Telegram bots, verified</div>",
-            "url": "https://github.com/Armorys/awesome-telegram-bots-ai",
-            "title": "Armorys/awesome-telegram-bots-ai: Telegram AI 机器人精选（中文）｜ChatGPT、AI 绘画、翻译、写作与自动化机器人，逐一核验持续更新；111 个机器人总榜见主项目 Awesome Telegram Bots CN | Best AI Telegram bots, verified",
-            "date_modified": "2026-12-23T12:51:50.000Z",
-            "date_published": "2026-01-20T15:28:24.000Z",
-            "author": {
-                "name": "Armorys",
-                "url": "https://github.com/Armorys"
             }
         },
         {
@@ -149,50 +116,6 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/366325984?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney V9 examples &amp; prompts: the best real-world cases (47), picked by EvalCases — with context and links to watch or run each one</div>",
-            "url": "https://github.com/evalcases/awesome-midjourney-v9-cases",
-            "title": "evalcases/awesome-midjourney-v9-cases: Midjourney V9 examples & prompts: the best real-world cases (47), picked by EvalCases — with context and links to watch or run each one",
-            "date_modified": "2026-12-25T04:04:22.000Z",
-            "date_published": "2026-12-13T17:01:36.000Z",
-            "author": {
-                "name": "evalcases",
-                "url": "https://github.com/evalcases"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/123657139?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Right-click any AI-generated image on the web to instantly reverse-engineer its prompt. Works with Midjourney, DALL-E, Stable Diffusion, Flux, and more.</div>",
-            "url": "https://github.com/Amarel-Taylor-Scott/promptlens-extension",
-            "title": "Amarel-Taylor-Scott/promptlens-extension: Right-click any AI-generated image on the web to instantly reverse-engineer its prompt. Works with Midjourney, DALL-E, Stable Diffusion, Flux, and more.",
-            "date_modified": "2026-12-10T15:08:27.000Z",
-            "date_published": "2026-05-23T14:15:04.000Z",
-            "author": {
-                "name": "Amarel-Taylor-Scott",
-                "url": "https://github.com/Amarel-Taylor-Scott"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208629863?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/r0ze998/midjourney-clone",
-            "title": "r0ze998/midjourney-clone",
-            "date_modified": "2026-11-10T14:08:37.000Z",
-            "date_published": "2025-04-27T11:37:27.000Z",
-            "author": {
-                "name": "r0ze998",
-                "url": "https://github.com/r0ze998"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/142170706?u=1c297796d76611ba002094c362f45c4636fb64ea&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>PixVerse API examples by useapi.net, on your PixVerse subscription: PixVerse V7, Seedance 2.6, Kling 4.5 Preview and Veo 3.1 video, Midjourney V8.2 and Nano Banana 3 images, animated GIFs, AI music videos, music and speech. Node.js, an n8n Google Sheets queue and a hosted MCP server.</div>",
-            "url": "https://github.com/useapi/pixverse-api",
-            "title": "useapi/pixverse-api: PixVerse API examples by useapi.net, on your PixVerse subscription: PixVerse V7, Seedance 2.6, Kling 4.5 Preview and Veo 3.1 video, Midjourney V8.2 and Nano Banana 3 images, animated GIFs, AI music videos, music and speech. Node.js, an n8n Google Sheets queue and a hosted MCP server.",
-            "date_modified": "2026-12-24T03:33:15.000Z",
-            "date_published": "2026-06-22T01:08:03.000Z",
-            "author": {
-                "name": "useapi",
-                "url": "https://github.com/useapi"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/246009595?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI 订阅海外付款教程合集：ChatGPT / Claude / Gemini / Cursor / Midjourney 怎么付款、被拒怎么查（PinkWallet 旗下 Pink Card 团队整理）</div>",
             "url": "https://github.com/shiqi446-blip/shiqi446-blip.github.io",
             "title": "shiqi446-blip/shiqi446-blip.github.io: AI 订阅海外付款教程合集：ChatGPT / Claude / Gemini / Cursor / Midjourney 怎么付款、被拒怎么查（PinkWallet 旗下 Pink Card 团队整理）",
@@ -204,10 +127,54 @@
             }
         },
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/4691137?u=e68af04b3dfc9b46135fc7cdc5b8cb9e77cffef5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A catalogue of Midjourney v6 SREF codes</div>",
+            "url": "https://github.com/alexkorol/seedvault",
+            "title": "alexkorol/seedvault: A catalogue of Midjourney v6 SREF codes",
+            "date_modified": "2026-12-17T02:56:37.000Z",
+            "date_published": "2024-06-28T14:27:35.000Z",
+            "author": {
+                "name": "alexkorol",
+                "url": "https://github.com/alexkorol"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/38037301?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>PromptPins (<a href=\"https://promptpins.in/\" class=\"Link--inTextBlock\" rel=\"nofollow\">https://promptpins.in/</a>) is a curated gallery of tested AI photo editing and generation prompts in English and Hindi. Creators can preview results and copy face-preserving prompts in one click for Google Gemini, ChatGPT, and Midjourney—covering Boys, Girls, Couples, Christmas, New Year 2027, Makar Sankranti, and Ayyappa Swamy portraits.</div>",
+            "url": "https://github.com/narahari24/gemini-chatgpt-photo-prompts",
+            "title": "narahari24/gemini-chatgpt-photo-prompts: PromptPins (https://promptpins.in/) is a curated gallery of tested AI photo editing and generation prompts in English and Hindi. Creators can preview results and copy face-preserving prompts in one click for Google Gemini, ChatGPT, and Midjourney—covering Boys, Girls, Couples, Christmas, New Year 2027, Makar Sankranti, and Ayyappa Swamy portraits.",
+            "date_modified": "2026-12-21T07:47:26.000Z",
+            "date_published": "2026-12-14T10:31:28.000Z",
+            "author": {
+                "name": "narahari24",
+                "url": "https://github.com/narahari24"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/125879259?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Practical prompting guides for Claude, GPT, Gemini, Midjourney and other AI models, with a prompt optimizer for Claude</div>",
+            "url": "https://github.com/LexioSteel/ai-prompt-guides",
+            "title": "LexioSteel/ai-prompt-guides: Practical prompting guides for Claude, GPT, Gemini, Midjourney and other AI models, with a prompt optimizer for Claude",
+            "date_modified": "2026-12-23T20:05:13.000Z",
+            "date_published": "2026-12-23T18:08:27.000Z",
+            "author": {
+                "name": "LexioSteel",
+                "url": "https://github.com/LexioSteel"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/4326215?u=0c459c6b373cb854c019b64d653c447aaeefb18b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.</div>",
+            "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+            "title": "Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+            "date_modified": "2026-12-26T04:04:40.000Z",
+            "date_published": "2023-05-09T14:12:37.000Z",
+            "author": {
+                "name": "Anil-matcha",
+                "url": "https://github.com/Anil-matcha"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/343440925?u=c74bc119161abc0a9114c62ffb5507d7f9388ab0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️</div>",
             "url": "https://github.com/BreakerBoard/Midjourney-Unlimited-Generator",
             "title": "BreakerBoard/Midjourney-Unlimited-Generator: ⭐️ Midjourney Generator AI Art Generator v1.0 for Images featuring Setup Installer Windows 11, Keygen License Key, Pre-Activated Version, Latest Build and Direct Genuine Original. Get Desktop PC Installation with High-Quality Art Creation ⭐️",
-            "date_modified": "2026-12-16T15:22:57.000Z",
+            "date_modified": "2026-12-25T13:16:46.000Z",
             "date_published": "2026-12-16T12:34:43.000Z",
             "author": {
                 "name": "BreakerBoard",
@@ -215,14 +182,47 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/373267492?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Midjourney v7 — full image generation with new models, styles and fast hours. Full unlocked build, no key or account, updated 24.12.2026 for Windows 10/11.</div>",
-            "url": "https://github.com/Midjourney-v7/.github",
-            "title": "Midjourney-v7/.github: Midjourney v7 — full image generation with new models, styles and fast hours. Full unlocked build, no key or account, updated 24.12.2026 for Windows 10/11.",
-            "date_modified": "2026-12-24T18:40:31.000Z",
-            "date_published": "2026-12-24T18:40:28.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/176904711?u=bad8bc62257dc6e4a1ce686fdd0f0f0cbe1e6f7f&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AI video reference analyzer (\"iZotope Ozone for video\"): break any clip (&lt;=210s) into Image/Video/Audio AI prompts, Ref Swap, BXX_AI_BLOCK.zip, storyboards, .cube LUT &amp; LUFS/BPM — plus ready timelines for CapCut, DaVinci Resolve, Premiere, Final Cut, Remotion, HyperFrames, FFmpeg &amp; Blender (Remote MCP).</div>",
+            "url": "https://github.com/aisflows/decadre-showcase",
+            "title": "aisflows/decadre-showcase: AI video reference analyzer (\"iZotope Ozone for video\"): break any clip (<=210s) into Image/Video/Audio AI prompts, Ref Swap, BXX_AI_BLOCK.zip, storyboards, .cube LUT & LUFS/BPM — plus ready timelines for CapCut, DaVinci Resolve, Premiere, Final Cut, Remotion, HyperFrames, FFmpeg & Blender (Remote MCP).",
+            "date_modified": "2026-12-25T20:06:18.000Z",
+            "date_published": "2026-12-23T08:02:37.000Z",
             "author": {
-                "name": "Midjourney-v7",
-                "url": "https://github.com/Midjourney-v7"
+                "name": "aisflows",
+                "url": "https://github.com/aisflows"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/176904711?u=bad8bc62257dc6e4a1ce686fdd0f0f0cbe1e6f7f&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Zero-media Agent Skill &amp; plugin manifests for DeCadre Remote MCP — AI video analyzer turning clips (&lt;=210s) into Image/Video/Audio prompts, LUT, LUFS/BPM &amp; ready timelines for CapCut, Resolve, Premiere, Final Cut, Remotion, HyperFrames, FFmpeg &amp; Blender.</div>",
+            "url": "https://github.com/aisflows/decadre-mcp-skill",
+            "title": "aisflows/decadre-mcp-skill: Zero-media Agent Skill & plugin manifests for DeCadre Remote MCP — AI video analyzer turning clips (<=210s) into Image/Video/Audio prompts, LUT, LUFS/BPM & ready timelines for CapCut, Resolve, Premiere, Final Cut, Remotion, HyperFrames, FFmpeg & Blender.",
+            "date_modified": "2026-12-25T08:39:22.000Z",
+            "date_published": "2026-12-25T06:19:09.000Z",
+            "author": {
+                "name": "aisflows",
+                "url": "https://github.com/aisflows"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/179192189?u=777db07b8709e7f01e9c84b402491f26d9fef39b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Full Stack MERN AI Image Generation App MidJourney &amp; DALL E Clone</div>",
+            "url": "https://github.com/vishu12358/AI_image_generation_website",
+            "title": "vishu12358/AI_image_generation_website: Full Stack MERN AI Image Generation App MidJourney & DALL E Clone",
+            "date_modified": "2026-12-25T17:30:27.000Z",
+            "date_published": "2026-12-25T17:30:25.000Z",
+            "author": {
+                "name": "vishu12358",
+                "url": "https://github.com/vishu12358"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/84154488?u=5bbde34d9843ab5ad14184bf14aac98fb9aa760c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Huge AI models catalog. A curated list of AI tools, platforms, and resources across various domains.</div>",
+            "url": "https://github.com/mehmetkahya0/AI-Catalog",
+            "title": "mehmetkahya0/AI-Catalog: Huge AI models catalog. A curated list of AI tools, platforms, and resources across various domains.",
+            "date_modified": "2026-12-25T12:26:23.000Z",
+            "date_published": "2023-06-30T08:27:24.000Z",
+            "author": {
+                "name": "mehmetkahya0",
+                "url": "https://github.com/mehmetkahya0"
             }
         }
     ]
